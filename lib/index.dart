@@ -1,0 +1,52 @@
+// Export pages
+export '/src/features/welcome/pages/welcome_page/welcome_page_widget.dart'
+    show WelcomePageWidget;
+export '/src/features/home/pages/inicio/inicio_widget.dart' show InicioWidget;
+export '/src/features/authentication/pages/login_page/login_page_widget.dart'
+    show LoginPageWidget;
+export '/src/features/authentication/pages/signup_page/signup_page_widget.dart'
+    show SignupPageWidget;
+export '/src/features/authentication/pages/forgot_password_page/forgot_password_page_widget.dart'
+    show ForgotPasswordPageWidget;
+export '/src/features/authentication/pages/verify_otp_page/verify_otp_page_widget.dart'
+    show VerifyOtpPageWidget;
+export '/src/features/home/pages/foodii_recommended_page/foodii_recommended_page_widget.dart'
+    show FoodiiRecommendedPageWidget;
+export '/src/features/home/pages/lista_categoria/lista_categoria_widget.dart'
+    show ListaCategoriaWidget;
+export '/src/features/home/pages/explore_page/explore_page_widget.dart'
+    show ExplorePageWidget;
+export '/src/features/explore/pages/best_recipes_page/best_recipes_page_widget.dart'
+    show BestRecipesPageWidget;
+export '/src/features/explore/pages/all_chefs_page/all_chefs_page_widget.dart'
+    show AllChefsPageWidget;
+export '/src/features/explore/pages/chef_details_page/chef_details_page_widget.dart'
+    show ChefDetailsPageWidget;
+export '/src/features/explore/chef_all_recipes_page/chef_all_recipes_page_widget.dart'
+    show ChefAllRecipesPageWidget;
+export '/src/features/home/pages/compra_rapida/compra_rapida_widget.dart'
+    show CompraRapidaWidget;
+export '/src/features/home/pages/conta/conta_widget.dart' show ContaWidget;
+export '/src/features/profile/pages/profile_dummy_page/profile_dummy_page_widget.dart'
+    show ProfileDummyPageWidget;
+export '/src/features/profile/pages/language_page/language_page_widget.dart'
+    show LanguagePageWidget;
+export '/src/features/profile/pages/edit_profile_page/edit_profile_page_widget.dart'
+    show EditProfilePageWidget;
+export '/src/features/profile/pages/help_page/help_page_widget.dart'
+    show HelpPageWidget;
+export '/src/features/home/pages/carrinho/carrinho_widget.dart'
+    show CarrinhoWidget;
+export '/src/features/notifications/pages/notifications_page/notifications_page_widget.dart'
+    show NotificationsPageWidget;
+export '/src/features/authentication/pages/loginnew/loginnew_widget.dart'
+    show LoginnewWidget;
+export '/src/features/authentication/pages/cadastro_new/cadastro_new_widget.dart'
+    show CadastroNewWidget;
+export '/src/features/home/pages/produtos_detalhados_t/produtos_detalhados_t_widget.dart'
+    show ProdutosDetalhadosTWidget;
+export '/src/features/home/pages/lista_produtos/lista_produtos_widget.dart'
+    show ListaProdutosWidget;
+export '/src/features/home/pages/carrinho_t/carrinho_t_widget.dart'
+    show CarrinhoTWidget;
+export '/teste/teste_widget.dart' show TesteWidget;
